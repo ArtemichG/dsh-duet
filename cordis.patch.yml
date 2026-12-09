@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-duet
+      name: dsh-duet
+      # PTC preset carries the plugin tool bridge (Computer Use and other
+      # preset-scoped plugin tools) while Duet keeps origin=subagent, so thread
+      # sessions still stay out of the main sidebar.
+      config:
+        agentPreset: ptc
